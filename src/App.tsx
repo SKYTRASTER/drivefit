@@ -106,9 +106,18 @@ export default function App() {
       return;
     }
 
+    const voiceSteps = activeExercise.voiceSteps;
     const elapsed = activeExercise.duration - remaining;
-    const nextCue = activeExercise.voiceSteps[cueIndexRef.current];
-    if (!nextCue || elapsed < nextCue.at) {
+    const nextCue = voiceSteps[cueIndexRef.current];
+    if (!nextCue) {
+      return;
+    }
+
+    const usesRemainingTimeline =
+      voiceSteps.length > 1 && voiceSteps[0].at > voiceSteps[voiceSteps.length - 1].at;
+    const triggerAt = usesRemainingTimeline ? activeExercise.duration - nextCue.at : nextCue.at;
+
+    if (elapsed === 0 || elapsed < Math.max(triggerAt, 0)) {
       return;
     }
 
