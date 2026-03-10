@@ -1,0 +1,5 @@
+{
+  "name": "DriveFit",
+  "description": "Physical activity and stretching app for drivers. Includes safe exercises for driving and full routines for parking breaks.",
+  "requestFramePermissions": []
+}

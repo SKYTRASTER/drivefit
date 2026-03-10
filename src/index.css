@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-drive-bg: #151619;
+  --color-drive-accent: #F27D26;
+  --color-drive-safe: #10B981;
+}
+
+body {
+  background-color: var(--color-drive-bg);
+  color: white;
+  font-family: var(--font-sans);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@keyframes exercise-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.1); opacity: 1; }
+}
+
+@keyframes exercise-rotate {
+  0% { transform: rotate(-15deg); }
+  100% { transform: rotate(15deg); }
+}
+
+@keyframes exercise-slide {
+  0% { transform: translateY(10px); }
+  100% { transform: translateY(-10px); }
+}
+
+@keyframes exercise-expand {
+  0% { transform: scale(0.9); opacity: 0.5; }
+  100% { transform: scale(1.2); opacity: 1; }
+}
+
+.animate-ex-pulse { animation: exercise-pulse 2s ease-in-out infinite; }
+.animate-ex-rotate { animation: exercise-rotate 2s ease-in-out infinite alternate; }
+.animate-ex-slide { animation: exercise-slide 2s ease-in-out infinite alternate; }
+.animate-ex-expand { animation: exercise-expand 4s ease-in-out infinite alternate; }
+

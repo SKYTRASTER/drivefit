@@ -1,0 +1,22 @@
+{
+  "name": "DriveFit - Дорожный атлас здоровья",
+  "short_name": "DriveFit",
+  "description": "Упражнения для водителей в пути и на парковке",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0B0D",
+  "theme_color": "#F27D26",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/drivefit/192/192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://picsum.photos/seed/drivefit/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
